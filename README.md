@@ -4,6 +4,8 @@
 Знаю изнутри, где теряются заявки, остатки и сроки — и сам проектирую и внедряю системы учёта:
 Python, PyQt6, FastAPI, SQLAlchemy, PostgreSQL / SQLite, импорт 1С/Excel.
 
+> **Честно о моей роли:** я не классический программист — код собираю с помощью ИИ-агентов. Моя сильная сторона — 17 лет в реальном производстве: я сам проектирую контуры учёта, логику, роли, проверяю расчёты на данных и довожу инструмент до работы. Если у вас есть команда разработчиков — я для них бизнес-аналитик и руководитель проекта, который приносит не размытое ТЗ, а проверенную логику и готовый прототип. Если разработчиков нет — могу сам закрывать внутренние задачи учёта с помощью ИИ.
+
 - **Портфолио (RU):** [fohnregister810-dev.github.io/portfolio](https://fohnregister810-dev.github.io/portfolio/)
 - **Portfolio (EN):** [fohnregister810-dev.github.io/portfolio/en/](https://fohnregister810-dev.github.io/portfolio/en/)
 - **PDF-презентация (6 стр.):** [portfolio-dmitry.pdf](https://fohnregister810-dev.github.io/portfolio/assets/portfolio-dmitry.pdf)
