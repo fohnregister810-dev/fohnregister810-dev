@@ -10,6 +10,7 @@ Python, PyQt6, FastAPI, SQLAlchemy, PostgreSQL / SQLite, импорт 1С/Excel.
 - **Portfolio (EN):** [fohnregister810-dev.github.io/portfolio/en/](https://fohnregister810-dev.github.io/portfolio/en/)
 - **PDF-презентация (6 стр.):** [portfolio-dmitry.pdf](https://fohnregister810-dev.github.io/portfolio/assets/portfolio-dmitry.pdf)
 - **Резюме на hh.ru:** [Аналитик производственного учёта / руководитель проектов автоматизации](https://nizhny-tagil.hh.ru/resume/8ba3e28bff0ae1a2eb0039ed1f7937696b4939)
+- **Хабр Карьера:** [career.habr.com/shubinsdv](https://career.habr.com/shubinsdv)
 
 ### Кейсы (интерфейс, видео-демо и архитектура)
 
